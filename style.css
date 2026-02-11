@@ -1,0 +1,34 @@
+#calculator{
+    background-color:rgb(42, 39, 58);
+    width : fit-content;
+    display:flex;
+    flex-direction:column;
+    align-items : center;
+    margin : 190px auto  ;
+    border-radius : 20px 
+}
+button{
+    width:70px;
+    height:70px;
+    margin:5px;
+    color : white;
+    background-color:rgb(71, 136, 222);
+    border-radius : 50px;
+    cursor:pointer;
+    font-size:30px
+}
+button:hover{
+    background-color:rgb(42, 42, 191)
+}
+#displayArea{
+    width:340px;
+    height : 100px;
+    background:wheat;
+    border-radius : 10px;
+    padding:10px;
+    margin:20px;
+    display:flex;
+    align-items:center;
+    overflow-x : scroll;
+    font-size:40px;
+}
